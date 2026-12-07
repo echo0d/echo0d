@@ -14,7 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-![贡献趋势](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=echo0d&theme=github-compact&hide_border=true)
 
 ![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=echo0d&layout=compact&hide=powershell)
 
